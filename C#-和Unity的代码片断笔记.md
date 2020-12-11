@@ -1,5 +1,4 @@
 
-***
 ###  方法名与类名的获取<br>
 建议，先引入命名空间，减少代码量<br>
 using System.Reflection;<br>
