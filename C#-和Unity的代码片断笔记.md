@@ -22,6 +22,9 @@ System.Reflection.MethodBase.GetCurrentMethod().Name;
 ```c#
 using UnityEngine;
 using System.Reflection;
+```
+打印输出：<br>
+```c#
 Debug.LogFormat("{0} {1}", MethodBase.GetCurrentMethod().DeclaringType.Name, MethodBase.GetCurrentMethod().Name);
 ```
 ***
