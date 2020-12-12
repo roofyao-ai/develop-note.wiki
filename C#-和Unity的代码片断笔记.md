@@ -8,7 +8,9 @@ using System.Reflection;<br>
 ***
 ### 快捷的打印Log<br>
 使用前需要using如下：<br>
+```c#
 using UnityEngine;<br>
 using System.Reflection;<br>
 Debug.LogFormat("{0} {1}", MethodBase.GetCurrentMethod().DeclaringType.Name, MethodBase.GetCurrentMethod().Name);
+```
 ***
