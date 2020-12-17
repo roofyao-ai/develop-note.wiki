@@ -17,13 +17,13 @@ System.Reflection.MethodBase.GetCurrentMethod().DeclaringType.FullName;
 System.Reflection.MethodBase.GetCurrentMethod().Name;
 ```
 ***
-### 快捷的打印Log<br>
-使用前需要using如下：<br>
+### 快捷的打印Log
+**使用前需要using如下**
 ```c#
 using UnityEngine;
 using System.Reflection;
 ```
-**打印输出：**
+**打印输出**
 ```c#
 Debug.LogFormat("{0} {1}", MethodBase.GetCurrentMethod().DeclaringType.Name, MethodBase.GetCurrentMethod().Name);
 ```
