@@ -28,12 +28,21 @@ using System.Reflection;
 Debug.LogFormat("{0} {1}", MethodBase.GetCurrentMethod().DeclaringType.Name, MethodBase.GetCurrentMethod().Name);
 ```
 ***
-### 用代码给Image替换资源图片，尺寸为图片的原始尺寸<br>
+### 图片Image相关
+**用代码给Image替换资源图片，尺寸为图片的原始尺寸**
 ```c#
 public void SetImage(Image image, string resourceName) {
     Texture2D texture = Resources.Load(resourceName) as Texture2D;
     Sprite sprite = Sprite.Create(texture, new Rect(0f, 0f, texture.width, texture.height),
                                   new Vector2(0.5f, 0.5f), 1f);
     image.GetComponent<Image>().sprite = sprite;
+}
+```
+**改变图片的alpha值**
+```c#
+public void SetAlpha(float alpha) {
+    Color color = image.GetComponent<Image>().color;
+    color.a = alpha;
+    image.GetComponent<Image>().color = color;
 }
 ```
