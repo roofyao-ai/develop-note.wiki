@@ -1,35 +1,35 @@
 
 ###  方法名与类名的获取<br>
-**建议，先引入命名空间，减少代码量**
+建议，先引入命名空间，减少代码量
 ```c# 
 using System.Reflection;
 ```
-**获取C#类中类名**
+获取C#类中类名
 ```c#
 System.Reflection.MethodBase.GetCurrentMethod().DeclaringType.Name;
 ```
-**获取C#类中类名（包含命名空间）**
+获取C#类中类名（包含命名空间）
 ```c#
 System.Reflection.MethodBase.GetCurrentMethod().DeclaringType.FullName;
 ```
-**获取C# 类中方法名**
+获取C# 类中方法名
 ```c#
 System.Reflection.MethodBase.GetCurrentMethod().Name;
 ```
 ***
 ### 快捷的打印Log
-**使用前需要using如下**
+使用前需要using如下
 ```c#
 using UnityEngine;
 using System.Reflection;
 ```
-**打印输出**
+打印输出
 ```c#
 Debug.LogFormat("{0} {1}", MethodBase.GetCurrentMethod().DeclaringType.Name, MethodBase.GetCurrentMethod().Name);
 ```
 ***
 ### 图片Image相关
-**用代码给Image替换资源图片，尺寸为图片的原始尺寸**
+用代码给Image替换资源图片，尺寸为图片的原始尺寸
 ```c#
 public void SetImage(Image image, string resourceName) {
     Texture2D texture = Resources.Load(resourceName) as Texture2D;
@@ -38,7 +38,7 @@ public void SetImage(Image image, string resourceName) {
     image.GetComponent<Image>().sprite = sprite;
 }
 ```
-**改变图片的alpha值**
+改变图片的alpha值
 ```c#
 public void SetAlpha(float alpha) {
     Color color = image.GetComponent<Image>().color;
