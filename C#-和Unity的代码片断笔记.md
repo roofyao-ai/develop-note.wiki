@@ -46,3 +46,13 @@ public void SetAlpha(float alpha) {
     image.GetComponent<Image>().color = color;
 }
 ```
+### Scene相关操作
+引用部分
+```c#
+using UnityEngine.SceneManagement;
+```
+跳转
+```c#
+SceneManager.LoadScene("Game", LoadSceneMode.Single); // "Game"是你的Scene名
+```
+
