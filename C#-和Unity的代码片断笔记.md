@@ -56,3 +56,12 @@ using UnityEngine.SceneManagement;
 SceneManager.LoadScene("Game", LoadSceneMode.Single); // "Game"是你的Scene名
 ```
 
+### delegate语法
+定义函数体
+```c#
+public delegate void OnCallback();
+```
+函数变量
+```c#
+public OnCallback callback;
+```
