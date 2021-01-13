@@ -12,6 +12,15 @@ private func currentUserLanguage() -> String {
     return lang
 }
 ```
+## url域名解析
+其实可以不用正则，用URLComponents即可
+```swift
+if let components = URLComponents(string: "http://www.baidu.com") {
+    if let host = components.host {
+        print(host)
+    }
+}
+```
 # SwiftUI
 ## UITextField
 ### 去掉键盘自动纠错
