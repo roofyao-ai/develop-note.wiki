@@ -13,8 +13,14 @@ private func currentUserLanguage() -> String {
 }
 ```
 # SwiftUI
-## 去掉键盘自动纠错
+## UITextField
+### 去掉键盘自动纠错
 添加修饰符
 ```swift
 .disableAutocorrection(true)
+```
+### 去掉智能首字母大写纠正
+添加修饰符
+```swift
+.autocapitalization(.none)
 ```
