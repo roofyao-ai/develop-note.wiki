@@ -1,4 +1,4 @@
 # 提交本地所有文件
 ```git
-git add *; git commit -m "create"; git push;
+git add *; git commit -m "go"; git push;
 ```
